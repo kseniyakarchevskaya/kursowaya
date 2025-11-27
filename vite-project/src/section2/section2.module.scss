@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@100..900&family=Manrope:wght@200..800&family=Ubuntu:wght@300;400;500;700&display=swap');
+body {
+    background-color: #1E1E1E;
+    font-family: "Manrope", sans-serif;
+}
+header {
+    width: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 15vh;
+    margin: 0 auto;
+    img {
+        width: 11%;
+        height: auto;
+    }
+    .head {
+        display: flex;
+        justify-content: space-between;
+        width: 45vw;
+        a {
+            list-style-type: none;
+            text-decoration: none;
+            color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.5rem;
+        }
+    }
+    button {
+        height: 4vh;
+        width: 7vw;
+        background-color: #10A37F;
+        border: none;
+        border-radius: 0.3rem;
+        color: #FFFFFF;
+        
+        font-optical-sizing: auto;
+        font-size: 1.6vh;
+        font-style: normal;
+    }
+}
+main {
+    .sec1 {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        height: 84vh;
+        
+        div {
+            display: flex;
+            width: 80%;
+            margin: 0 auto;
+            height: 9vh;
+           .pp1 {
+            color: #10A37F;
+            width: 1.5vw;
+           }
+           
+           p {
+            width: 4vw;
+            color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-size: 1.7vh;
+            font-style: normal;
+           }
+           .pp2 {
+            width: 27vw;
+            color: #10A37F;
+            
+            font-optical-sizing: auto;
+            font-size: 1.7vh;
+            font-style: normal;
+           }
+           .bb1 {
+            width: 2.5vw;
+            color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-size: 1.7vh;
+            font-style: normal;
+           }
+        }
+        img {
+            width: 80vw;
+            margin: 0 auto;
+        }
+    }
+    .sec2 {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        margin: 0 auto;
+        height: 84vh;
+        h1 {
+            color: #FFFFFF;
+            
+            height: 13vh;
+            font-size: 4vh;
+            font-style: normal;
+            font-weight: bold;
+        }
+        p {
+            color: #FFFFFF;
+            width: 70vw;
+            height: 25vh;
+            font-optical-sizing: auto;
+            font-size: 2.2vh;
+            font-style: normal;
+        }
+        h2 {
+            color: #FFFFFF;
+            height: 15vh;
+            
+            font-size: 4vh;
+            font-style: normal;
+            font-weight: bold;
+        }
+    }
+}
+footer {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    height: 35vh;
+    .fot1 {
+        display: flex;
+        justify-content: space-between;
+        .fot2 {
+            width: 50vw;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            a {
+                list-style-type: none;
+                text-decoration: none;
+                color: #FFFFFF;
+                
+                font-optical-sizing: auto;
+                font-weight: 400;
+                font-style: normal;
+                font-size: 2vh;
+            }
+        }
+    }
+    .polos {
+        height: 1px;
+        background-color: #2F2E34;
+    }
+    .fot3 {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 21vw;
+        p {
+            color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.7vh;
+        }
+        img {
+            width: 1.5vw;
+        }
+    }
+    .fot4 {
+        display: flex;
+        justify-content: space-between;
+        p {
+            color: #FFFFFF;
+            width: 12vw;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.6vh;
+        }
+        .p1 {
+            width: 35vw;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 2vh;
+        }
+    }
+}

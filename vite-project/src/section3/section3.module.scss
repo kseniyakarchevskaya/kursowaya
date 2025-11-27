@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@100..900&family=Manrope:wght@200..800&family=Ubuntu:wght@300;400;500;700&display=swap');
+body {
+    background-color: #1E1E1E;
+    font-family: "Manrope", sans-serif;
+}
+.productcard {
+   .shad {
+    width: 14vw;
+    height: 25vh;
+    } 
+    .ppp2 {
+        height: 3.3vh;
+        color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-size: 1.8vh;
+            font-style: normal;
+            font-weight: bold;
+    }
+    .ppp1 {
+        height: 9vh;
+         color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-size: 1.5vh;
+            font-style: normal;
+            width: 13vw;
+    }
+}
+
+header {
+    width: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 15vh;
+    margin: 0 auto;
+    img {
+        width: 11%;
+        height: auto;
+    }
+    .head {
+        display: flex;
+        justify-content: space-between;
+        width: 45vw;
+        a {
+            list-style-type: none;
+            text-decoration: none;
+            color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.5rem;
+        }
+    }
+    button {
+        height: 4vh;
+        width: 7vw;
+        background-color: #10A37F;
+        border: none;
+        border-radius: 0.3rem;
+        color: #FFFFFF;
+        
+        font-optical-sizing: auto;
+        font-size: 1.6vh;
+        font-style: normal;
+    }
+}
+main {
+    .sec1 {
+        
+        
+        margin: 0 auto;
+        width: 100%;
+        div {
+            .glv {
+                display: flex;
+                width: 80%;
+                margin: 0 auto;
+                justify-content: space-evenly;
+                height: 7vh;
+                p {
+                    color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-size: 1.7vh;
+            font-style: normal;
+                }
+                .pp1 {
+                    width: 60vw;
+                     color: #10A37F;
+            
+            font-optical-sizing: auto;
+            font-size: 1.7vh;
+            font-style: normal;
+                }
+            }
+            .productsgrid {
+                width: 69%;
+                display: flex;
+                flex-wrap: wrap;
+                margin: 0 auto;
+                justify-content: space-between;
+            }
+        }
+    }
+}
+footer {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    height: 30vh;
+    .fot1 {
+        display: flex;
+        justify-content: space-between;
+        .fot2 {
+            width: 50vw;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            a {
+                list-style-type: none;
+                text-decoration: none;
+                color: #FFFFFF;
+                
+                font-optical-sizing: auto;
+                font-weight: 400;
+                font-style: normal;
+                font-size: 1.7vh;
+            }
+        }
+    }
+    .polos {
+        height: 1px;
+        background-color: #2F2E34;
+    }
+    .fot3 {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 21vw;
+        p {
+            color: #FFFFFF;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.5vh;
+        }
+        img {
+            width: 1.5vw;
+        }
+    }
+    .fot4 {
+        display: flex;
+        justify-content: space-between;
+        p {
+            color: #FFFFFF;
+            width: 12vw;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.6vh;
+        }
+        .p1 {
+            width: 35vw;
+            
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.6vh;
+        }
+    }
+}
